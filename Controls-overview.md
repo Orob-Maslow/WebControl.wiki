@@ -4,17 +4,17 @@ Holding the wiimote in "classic mode" with the digital pad on the left and the 1
 
 Pressing 1 AND
 
-UP (move sled up)
-DOWN (move sled down)
-LEFT (move sled left)
-RIGHT (move sled right)
-HOME (set sled home position as current location) - Keep holding 1 and then press A to confirm
+>UP (move sled up)
+>DOWN (move sled down)
+>LEFT (move sled left)
+>RIGHT (move sled right)
+>HOME (set sled home position as current location) - Keep holding 1 and then press A to confirm
 
 Pressing 2 AND
 
-UP (raise z axis up)
-DOWN (lower z axis down)
-HOME (zero z axis) - keep holding 2 and then press A to confirm
+>UP (raise z axis up)
+>DOWN (lower z axis down)
+>HOME (zero z axis) - keep holding 2 and then press A to confirm
 
 Pressing HOME will move the sled to home position
 
