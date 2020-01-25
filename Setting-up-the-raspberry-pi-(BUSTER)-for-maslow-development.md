@@ -87,40 +87,41 @@ source /usr/local/bin/virtualenvwrapper.sh
 >sudo pip3 install -r requirements.txt
 
 ##install cwiid (if you want to do wii controller work)
->git clone https://github.com/azzra/python3-wiimote.git
->aclocal
->autoconf
->./configure
->make
->sudo make install
+$ git clone https://github.com/azzra/python3-wiimote.git
+$ aclocal
+$ autoconf
+$ ./configure
+$ make
+$ sudo make install
 
 # OPTIONAL install samba file sharing
 One other item if working with a raspberry pi (rpi) that makes my life easier is enabling the samba server so you can copy your gcode files over or work on the rpi code in visual studio code and have the code saved directly on the rpi.
 
-sudo apt-get install samba samba-common-bin
-sudo nano /etc/samba/smb.conf
+$ sudo apt-get install samba samba-common-bin
+$ sudo nano /etc/samba/smb.conf
+
 set mask to 775 or 777 for items in there
 
-[global]
-netbios name = MaslowPi
-server string = Maslow File Drop
-workgroup = WORKGROUP
+> [global]
+> netbios name = MaslowPi
+> server string = Maslow File Drop
+> workgroup = WORKGROUP
 
-[MASLOW]
-path = /home/pi/
-comment = No comment
-writeable=Yes
-create mask=0777
-directory mask=0777
-public=yes
+> [MASLOW]
+> path = /home/pi/
+> comment = No comment
+> writeable=Yes
+> create mask=0777
+> directory mask=0777
+> public=yes
 
-[GCODE]
-path = /home/pi/.WebControl/gcode
-comment = No comment
-writeable=Yes
-create mask=0777
-directory mask=0777
-public=yes
+> [GCODE]
+> path = /home/pi/.WebControl/gcode
+> comment = No comment
+> writeable=Yes
+> create mask=0777
+> directory mask=0777
+> public=yes
 
-sudo smbpasswd -a pi
-sudo service smbd restart
+$ sudo smbpasswd -a pi
+$ sudo service smbd restart
