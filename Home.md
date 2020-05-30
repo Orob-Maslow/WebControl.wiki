@@ -1,1 +1,1 @@
-Welcome to the WebControl wiki!
+https://github.com/WebControlCNC/WebControl.wiki.git
